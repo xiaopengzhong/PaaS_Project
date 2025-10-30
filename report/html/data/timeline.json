@@ -4,22 +4,35 @@
   "children" : [ {
     "name" : "DESKTOP-D12DO4L",
     "children" : [ {
-      "name" : "16320-MainThread",
+      "name" : "12808-MainThread",
       "children" : [ {
-        "name" : "验证用户能成功从商品详情页加购并进入结算页",
-        "uid" : "246509c9afc48a0",
-        "parentUid" : "d48c1890d7c87e91e2209fe01782df14",
-        "status" : "passed",
+        "name" : "test_clear_cart",
+        "uid" : "5091d3519c0c99e",
+        "parentUid" : "2d4be07a7ea6eed7009da020fc9c0460",
+        "status" : "broken",
         "time" : {
-          "start" : 1759050263138,
-          "stop" : 1759050270795,
-          "duration" : 7657
+          "start" : 1759473363595,
+          "stop" : 1759473363595,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_remove_product",
+        "uid" : "4a08e773fa53cc75",
+        "parentUid" : "2d4be07a7ea6eed7009da020fc9c0460",
+        "status" : "broken",
+        "time" : {
+          "start" : 1759473363580,
+          "stop" : 1759473363580,
+          "duration" : 0
         },
         "flaky" : false,
         "newFailed" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "d48c1890d7c87e91e2209fe01782df14"
+      "uid" : "2d4be07a7ea6eed7009da020fc9c0460"
     } ],
     "uid" : "0fdc93fe537fd0674911fea02ba1cae5"
   } ]

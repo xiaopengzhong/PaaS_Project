@@ -7,7 +7,7 @@ import time
 import allure
 
 from lib.flows.login_flow import LoginFlow
-from lib.ui.H5.PaySuccessPage import PaySuccessPage
+from lib.ui.H5.pay_success_page import PaySuccessPage
 from lib.ui.H5.cart_page import CartPage
 from lib.ui.H5.checkout_page import CheckoutPage
 from lib.ui.H5.home_page import HomePage

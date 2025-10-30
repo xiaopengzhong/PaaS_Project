@@ -6,8 +6,12 @@
 
 import pytest
 
+from lib.api.cart import CartAPI
+from lib.flows.add_to_cart_flow import CartFlow
+from lib.ui.H5.cart_page import CartPage
 from lib.ui.H5.home_page import HomePage
 from lib.ui.web.login_page import LoginPage
+import pytest
 
 import pytest
 from selenium import webdriver
@@ -43,3 +47,13 @@ def home(driver):
     page.open()
     yield page
     page.quit()
+
+@pytest.fixture
+def clean_cart(admin_token):
+    """每个用例前后清空购物车（幂等处理）"""
+    CartAPI(admin_token).create_product()
+    yield
+    CartAPI(admin_token).create_product()
+
+
+

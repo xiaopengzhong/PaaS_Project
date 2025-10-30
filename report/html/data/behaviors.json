@@ -2,25 +2,30 @@
   "uid" : "b1a8273437954620fa374b796ffaacdd",
   "name" : "behaviors",
   "children" : [ {
-    "name" : "结算流程",
-    "children" : [ {
-      "name" : "加购并去结算",
-      "children" : [ {
-        "name" : "验证用户能成功从商品详情页加购并进入结算页",
-        "uid" : "246509c9afc48a0",
-        "parentUid" : "f3fe1dbcfe65136a6d88b22d03bfc41f",
-        "status" : "passed",
-        "time" : {
-          "start" : 1759050263138,
-          "stop" : 1759050270795,
-          "duration" : 7657
-        },
-        "flaky" : false,
-        "newFailed" : false,
-        "parameters" : [ ]
-      } ],
-      "uid" : "f3fe1dbcfe65136a6d88b22d03bfc41f"
-    } ],
-    "uid" : "dd107f07743364aa96a73ab49a9b040a"
+    "name" : "test_remove_product",
+    "uid" : "4a08e773fa53cc75",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "broken",
+    "time" : {
+      "start" : 1759473363580,
+      "stop" : 1759473363580,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_clear_cart",
+    "uid" : "5091d3519c0c99e",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "broken",
+    "time" : {
+      "start" : 1759473363595,
+      "stop" : 1759473363595,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
   } ]
 }

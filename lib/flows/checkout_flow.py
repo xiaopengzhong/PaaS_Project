@@ -8,8 +8,7 @@ from lib.flows.login_flow import LoginFlow
 from lib.ui.H5.cart_page import CartPage
 from lib.ui.H5.checkout_page import CheckoutPage
 from lib.ui.H5.home_page import HomePage
-
-from lib.ui.H5.product_page import ProductPage
+from lib.ui.H5.product_detail_page import ProductDetailPage
 
 
 class CheckoutFlow:
@@ -29,10 +28,10 @@ class CheckoutFlow:
         home.open_url("http://localhost:8060/#/")  # 返回首页
         home.click_first_product()  # 在首页点击一个商品
 
-        product_page = ProductPage(self.driver)
+        product_page = ProductDetailPage(self.driver)
 
-        product_page.add_to_cart()
-        product_page.go_to_cart()  # 点击跳转到购物车页面
+        product_page.click_add_to_cart()
+        product_page.click_go_to_cart()  # 点击跳转到购物车页面
         # 3. 购物车页面点击去结算
         cart_page = CartPage(self.driver)
         cart_page.go_checkout()

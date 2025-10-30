@@ -18,7 +18,7 @@ class CheckoutPage(BasePage):
     def __init__(self,driver):
         super().__init__(driver)
 
-    def is_order_success(self):
+    def is_checkout_page_loaded(self):
         """检查结算页是否加载成功"""
         return self.is_element_present(self.confirm_order_text)
 

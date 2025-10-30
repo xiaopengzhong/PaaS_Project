@@ -1,11 +1,21 @@
 [ {
-  "uid" : "246509c9afc48a0",
-  "name" : "验证用户能成功从商品详情页加购并进入结算页",
+  "uid" : "4a08e773fa53cc75",
+  "name" : "test_remove_product",
   "time" : {
-    "start" : 1759050263138,
-    "stop" : 1759050270795,
-    "duration" : 7657
+    "start" : 1759473363580,
+    "stop" : 1759473363580,
+    "duration" : 0
   },
-  "status" : "passed",
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "5091d3519c0c99e",
+  "name" : "test_clear_cart",
+  "time" : {
+    "start" : 1759473363595,
+    "stop" : 1759473363595,
+    "duration" : 0
+  },
+  "status" : "broken",
   "severity" : "normal"
 } ]

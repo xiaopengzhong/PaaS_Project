@@ -1,5 +1,43 @@
 {
   "uid" : "4b4757e66a1912dae1a509f688f20b0f",
   "name" : "categories",
-  "children" : [ ]
+  "children" : [ {
+    "name" : "Test defects",
+    "children" : [ {
+      "name" : "_pytest.fixtures.FixtureLookupError: ('admin_token', <SubRequest 'clean_cart' for <Function test_remove_product>>)",
+      "children" : [ {
+        "name" : "test_remove_product",
+        "uid" : "4a08e773fa53cc75",
+        "parentUid" : "fdc607e8c449cac2121ec9341c17b364",
+        "status" : "broken",
+        "time" : {
+          "start" : 1759473363580,
+          "stop" : 1759473363580,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "fdc607e8c449cac2121ec9341c17b364"
+    }, {
+      "name" : "_pytest.fixtures.FixtureLookupError: ('admin_token', <SubRequest 'clean_cart' for <Function test_clear_cart>>)",
+      "children" : [ {
+        "name" : "test_clear_cart",
+        "uid" : "5091d3519c0c99e",
+        "parentUid" : "74902a3efe1f2e01cc5451c8d4c28fa3",
+        "status" : "broken",
+        "time" : {
+          "start" : 1759473363595,
+          "stop" : 1759473363595,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "74902a3efe1f2e01cc5451c8d4c28fa3"
+    } ],
+    "uid" : "bdbf199525818fae7a8651db9eafe741"
+  } ]
 }

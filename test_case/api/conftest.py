@@ -12,9 +12,9 @@ from lib.api.businessRule import BusinessRule
 from lib.api.crud import Crud
 from lib.api.formula import Formula
 from lib.api.login import get_auth_tokens, paas_get_auth_tokens
-from lib.util.config_loader import load_yaml
-from lib.util.decorators import rate_limit
-from lib.util.logger import setup_logging
+from lib.utils.config_loader import load_yaml
+from lib.utils.decorators import rate_limit
+from lib.utils.logger import setup_logging
 #test_case/api/conftest.py
 
 

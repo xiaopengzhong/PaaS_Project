@@ -6,13 +6,13 @@ import json
 import allure
 import pytest
 
-from lib.util.config_loader import read_data
+from lib.utils.config_loader import load_yaml
 
 
 @pytest.mark.api
 @allure.feature('公式-系统变量功能和全部对象字段')
 class Test_Formula:
-    @pytest.mark.parametrize('params', read_data(file_path='case_data/formula.yaml')['formula'])
+    @pytest.mark.parametrize('params', load_yaml(file_path='case_data/formula.yaml')['formula'])
     def test_formula_01(self, before_formula, params):
         """
         系统变量用例

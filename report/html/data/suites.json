@@ -4,26 +4,39 @@
   "children" : [ {
     "name" : "test_case.ui.H5",
     "children" : [ {
-      "name" : "test_checkout_flow",
+      "name" : "test_cart_page_flow",
       "children" : [ {
-        "name" : "TestCheckoutFlow",
+        "name" : "TestCartFlow",
         "children" : [ {
-          "name" : "验证用户能成功从商品详情页加购并进入结算页",
-          "uid" : "246509c9afc48a0",
-          "parentUid" : "7be6ea93d47161e228ad5583441353bc",
-          "status" : "passed",
+          "name" : "test_remove_product",
+          "uid" : "4a08e773fa53cc75",
+          "parentUid" : "a3a8896f86b4d89679e508668d7cc35f",
+          "status" : "broken",
           "time" : {
-            "start" : 1759050263138,
-            "stop" : 1759050270795,
-            "duration" : 7657
+            "start" : 1759473363580,
+            "stop" : 1759473363580,
+            "duration" : 0
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_clear_cart",
+          "uid" : "5091d3519c0c99e",
+          "parentUid" : "a3a8896f86b4d89679e508668d7cc35f",
+          "status" : "broken",
+          "time" : {
+            "start" : 1759473363595,
+            "stop" : 1759473363595,
+            "duration" : 0
           },
           "flaky" : false,
           "newFailed" : false,
           "parameters" : [ ]
         } ],
-        "uid" : "7be6ea93d47161e228ad5583441353bc"
+        "uid" : "a3a8896f86b4d89679e508668d7cc35f"
       } ],
-      "uid" : "ca839b7c61d089151e08863816a799c3"
+      "uid" : "2eaf84457424345ea6605f482e853dae"
     } ],
     "uid" : "b7f1b7842b987a0f0ab1256da6fa6c49"
   } ]

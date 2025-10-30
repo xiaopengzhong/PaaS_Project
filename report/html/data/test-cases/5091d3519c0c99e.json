@@ -1,0 +1,70 @@
+{
+  "uid" : "5091d3519c0c99e",
+  "name" : "test_clear_cart",
+  "fullName" : "test_case.ui.H5.test_cart_page_flow.TestCartFlow#test_clear_cart",
+  "historyId" : "b19b08cdc71303949ed5b4eb86b80931",
+  "time" : {
+    "start" : 1759473363595,
+    "stop" : 1759473363595,
+    "duration" : 0
+  },
+  "description" : "清空购物车",
+  "descriptionHtml" : "<p>清空购物车</p>\n",
+  "status" : "broken",
+  "statusMessage" : "_pytest.fixtures.FixtureLookupError: ('admin_token', <SubRequest 'clean_cart' for <Function test_clear_cart>>)",
+  "statusTrace" : "file D:\\PycharmProjects\\onlineObject\\test_case\\ui\\H5\\test_cart_page_flow.py, line 48\n      def test_clear_cart(self, driver):\nfile D:\\PycharmProjects\\onlineObject\\test_case\\ui\\conftest.py, line 51\n  @pytest.fixture\n  def clean_cart(admin_token):\nE       fixture 'admin_token' not found\n>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, clean_cart, doctest_namespace, driver, extra, home, include_metadata_in_junit_xml, login_page, metadata, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory\n>       use 'pytest --fixtures [testpath]' for help on them.\n\nD:\\PycharmProjects\\onlineObject\\test_case\\ui\\conftest.py:51",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('clean_cart')"
+  }, {
+    "name" : "tag",
+    "value" : "ui"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case.ui.H5"
+  }, {
+    "name" : "suite",
+    "value" : "test_cart_page_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCartFlow"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-D12DO4L"
+  }, {
+    "name" : "thread",
+    "value" : "12808-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.ui.H5.test_cart_page_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ {
+      "name" : "Test defects",
+      "matchedStatuses" : [ ],
+      "flaky" : false
+    } ],
+    "tags" : [ "@pytest.mark.usefixtures('clean_cart')", "ui" ]
+  },
+  "source" : "5091d3519c0c99e.json",
+  "parameterValues" : [ ]
+}

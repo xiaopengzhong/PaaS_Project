@@ -1,20 +1,41 @@
 {
-  "bc86a5043c65bc74d0ba70760f885ae1" : {
+  "f3ea307d1324d00b26a4fba7a192e597" : {
     "statistic" : {
       "failed" : 0,
-      "broken" : 0,
+      "broken" : 1,
       "skipped" : 0,
-      "passed" : 1,
+      "passed" : 0,
       "unknown" : 0,
       "total" : 1
     },
     "items" : [ {
-      "uid" : "246509c9afc48a0",
-      "status" : "passed",
+      "uid" : "4a08e773fa53cc75",
+      "status" : "broken",
+      "statusDetails" : "_pytest.fixtures.FixtureLookupError: ('admin_token', <SubRequest 'clean_cart' for <Function test_remove_product>>)",
       "time" : {
-        "start" : 1759050263138,
-        "stop" : 1759050270795,
-        "duration" : 7657
+        "start" : 1759473363580,
+        "stop" : 1759473363580,
+        "duration" : 0
+      }
+    } ]
+  },
+  "b19b08cdc71303949ed5b4eb86b80931" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 1,
+      "skipped" : 0,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "5091d3519c0c99e",
+      "status" : "broken",
+      "statusDetails" : "_pytest.fixtures.FixtureLookupError: ('admin_token', <SubRequest 'clean_cart' for <Function test_clear_cart>>)",
+      "time" : {
+        "start" : 1759473363595,
+        "stop" : 1759473363595,
+        "duration" : 0
       }
     } ]
   }

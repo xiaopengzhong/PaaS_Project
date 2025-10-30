@@ -7,9 +7,9 @@ import json
 import allure
 import pytest
 
-from lib.util.config_loader import read_data
-from lib.util.decorators import rate_limit
-from lib.util.logger import attach_log
+from lib.utils.config_loader import read_data
+from lib.utils.decorators import rate_limit
+from lib.utils.logger import attach_log
 
 logger = logging.getLogger()
 

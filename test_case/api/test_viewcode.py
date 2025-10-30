@@ -5,7 +5,7 @@
 import allure
 import pytest
 
-from lib.util.config_loader import read_data
+from lib.utils.config_loader import read_data
 
 
 @pytest.mark.api

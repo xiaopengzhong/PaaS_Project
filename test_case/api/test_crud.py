@@ -9,9 +9,9 @@ import pytest
 
 
 # 获取 logger 实例
-from lib.util.config_loader import load_yaml
-from lib.util.decorators import rate_limit
-from lib.util.logger import setup_logging
+from lib.utils.config_loader import load_yaml
+from lib.utils.decorators import rate_limit
+from lib.utils.logger import setup_logging
 
 logger = setup_logging("api")
 
